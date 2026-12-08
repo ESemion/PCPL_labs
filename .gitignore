@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# .NET / F#
+bin/
+obj/
+*.user
+*.suo
+
+# PyCharm & macOS
+.idea/
+.DS_Store
